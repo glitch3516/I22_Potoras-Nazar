@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Інформаційний портал — Варіант 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Загальний лейаут сторінки через CSS Grid -->
+  <div class="portal-layout">
+
+    <!-- Шапка сайту -->
+    <header class="header">
+      <div class="logo">DailyNews</div>
+      <nav class="nav">
+        <a href="#" class="nav-link">Головна</a>
+        <a href="#" class="nav-link">Технології</a>
+        <a href="#" class="nav-link">Спорт</a>
+        <a href="#" class="nav-link">Наука</a>
+        <a href="#" class="nav-link">Контакти</a>
+      </nav>
+    </header>
+
+    <!-- Основна секція: блок новин на Grid -->
+    <main class="main-content">
+      <h1 class="section-title">Головні новини</h1>
+      
+      <section class="news-grid">
+        <!-- Найважливіша новина: 2 колонки і 2 рядки -->
+        <article class="news-card news-featured">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80" alt="Технологічний прорив" class="card-img">
+          <div class="card-body">
+            <span class="badge">Головне</span>
+            <h2 class="card-title">Глобальний технологічний прорив у сфері штучного інтелекту</h2>
+            <p class="card-desc">Провідні лабораторії світу анонсували спільний відкритий протокол для безпечної інтеграції нейромереж у повсякденну інфраструктуру.</p>
+          </div>
+        </article>
+
+        <!-- Новина 2 (звичайна) -->
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=600&q=80" alt="Мотоспорт" class="card-img">
+          <div class="card-body">
+            <span class="badge secondary">Спорт</span>
+            <h3 class="card-title">Відкриття весняного сезону моторалі</h3>
+            <p class="card-desc">Понад двісті райдерів вийшли на старт першого етапу чемпіонату.</p>
+          </div>
+        </article>
+
+        <!-- Новина 3 (звичайна) -->
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80" alt="Космос" class="card-img">
+          <div class="card-body">
+            <span class="badge secondary">Наука</span>
+            <h3 class="card-title">Нова орбітальна місія на Марс</h3>
+            <p class="card-desc">Апарат успішно передав детальні знімки полярних шапок планети.</p>
+          </div>
+        </article>
+
+        <!-- Новина 4: широка комірка на 2 колонки -->
+        <article class="news-card news-wide">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80" alt="Кібербезпека" class="card-img">
+          <div class="card-body">
